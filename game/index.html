@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lullock — a slow bedtime puzzle. Turn the moon rings, watch the night dim, breathe slowly, sleep well.">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Lullock: turn the moon rings to line up the crescents, then breathe slowly and drift to sleep"></canvas>
+<div id="hud">
+  <header>
+    <h1>Lullock</h1>
+    <p class="tagline">the bedtime puzzle that dims you to sleep</p>
+  </header>
+  <p id="phaseLabel" class="phase">Turn a ring. Settle it. The night will dim.</p>
+  <div id="ringDots" aria-hidden="true"><span></span><span></span><span></span></div>
+  <p id="hint">Drag a moon ring, or use &larr; &rarr; to turn the glowing ring and &uarr; &darr; to choose one.</p>
+  <p id="breathText" class="breath" hidden>breathe in</p>
+  <p id="breathCount" class="breath-count" hidden>breath 1 of 4</p>
+  <div id="endCard" hidden>
+    <p class="goodnight">good night</p>
+    <p class="endline">The moon is whole. The night is quiet.<br>Sleep well.</p>
+    <p class="again">Press R to begin again, slowly.</p>
+  </div>
+  <button id="soundBtn" type="button" aria-pressed="false">sound: off</button>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
