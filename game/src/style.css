@@ -1,0 +1,138 @@
+/* Lullock — calm night styling. System fonts only; nothing loads over the network. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0b1026;
+  color: #e8e4d6;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#game {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+#game.dragging { cursor: grabbing; }
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  text-align: center;
+}
+#hud header { margin-top: 22px; }
+#hud.quiet header { display: none; }
+#hud h1 {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  text-indent: 0.35em;
+  color: #f3e6b8;
+  text-shadow: 0 0 26px rgba(243, 230, 184, 0.45);
+}
+.tagline {
+  margin: 6px 0 0;
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0.08em;
+  color: #b9bed6;
+}
+.phase {
+  margin: 18px 0 0;
+  font-size: 17px;
+  color: #d8d3c0;
+  letter-spacing: 0.04em;
+}
+#ringDots { margin-top: 14px; }
+#ringDots span {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  margin: 0 7px;
+  border-radius: 50%;
+  border: 1px solid #8d94b8;
+  background: transparent;
+  transition: background 1.2s ease, border-color 1.2s ease;
+}
+#ringDots span.settled {
+  background: #f3e6b8;
+  border-color: #f3e6b8;
+  box-shadow: 0 0 10px rgba(243, 230, 184, 0.8);
+}
+#hint {
+  position: absolute;
+  bottom: 26px;
+  left: 0;
+  right: 0;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  color: #9aa1bd;
+  text-shadow: 0 1px 8px rgba(4, 6, 16, 0.95), 0 0 4px #0b1026;
+}
+.breath {
+  margin-top: 30px;
+  font-size: 34px;
+  font-style: italic;
+  letter-spacing: 0.12em;
+  color: #f3e6b8;
+}
+.breath-count {
+  margin-top: 10px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.22em;
+  color: #9aa1bd;
+}
+#endCard { margin-top: 18px; }
+.goodnight {
+  margin: 0;
+  font-size: 52px;
+  font-style: italic;
+  letter-spacing: 0.14em;
+  color: #f3e6b8;
+  text-shadow: 0 0 30px rgba(243, 230, 184, 0.5);
+}
+.endline {
+  margin: 16px 0 0;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #c9cddf;
+}
+.again {
+  margin-top: 22px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  color: #8d94b8;
+}
+#soundBtn {
+  position: absolute;
+  right: 22px;
+  bottom: 20px;
+  pointer-events: auto;
+  background: transparent;
+  border: 1px solid #565e7d;
+  border-radius: 999px;
+  padding: 7px 16px;
+  color: #b9bed6;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+}
+#soundBtn:hover { border-color: #f3e6b8; color: #f3e6b8; }
+#soundBtn:focus-visible { outline: 2px solid #f3e6b8; outline-offset: 3px; }
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
